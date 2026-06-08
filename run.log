@@ -1,0 +1,44 @@
+2026-06-03 15:33:22,115 - INFO - Job started
+2026-06-03 15:33:22,142 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:33:22,191 - ERROR - Job failed
+Traceback (most recent call last):
+  File "E:\vs code\mlops-task\run.py", line 70, in main
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-03 15:35:38,401 - INFO - Job started
+2026-06-03 15:35:38,401 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:35:38,421 - ERROR - Job failed
+Traceback (most recent call last):
+  File "E:\vs code\mlops-task\run.py", line 70, in main
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-03 15:35:47,713 - INFO - Job started
+2026-06-03 15:35:47,717 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:35:47,744 - ERROR - Job failed
+Traceback (most recent call last):
+  File "E:\vs code\mlops-task\run.py", line 71, in main
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-03 15:39:24,597 - INFO - Job started
+2026-06-03 15:39:24,597 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:39:24,614 - ERROR - Job failed
+Traceback (most recent call last):
+  File "E:\vs code\mlops-task\run.py", line 71, in main
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-03 15:39:30,377 - INFO - Job started
+2026-06-03 15:39:30,377 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:39:30,398 - ERROR - Job failed
+Traceback (most recent call last):
+  File "E:\vs code\mlops-task\run.py", line 71, in main
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-03 15:43:15,282 - INFO - Job started
+2026-06-03 15:43:15,282 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:47:26,724 - INFO - Job started
+2026-06-03 15:47:26,724 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-03 15:47:26,829 - INFO - Rows loaded: 10000
+2026-06-03 15:47:26,829 - INFO - Computing rolling mean
+2026-06-03 15:47:26,829 - INFO - Generating signals
+2026-06-03 15:47:26,839 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 115, 'seed': 42, 'status': 'success'}
+2026-06-03 15:47:26,839 - INFO - Job completed successfully
